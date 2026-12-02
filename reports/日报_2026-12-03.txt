@@ -1,0 +1,59 @@
+================================================
+Garmin 训练日报 · 2026-12-03
+================================================
+
+【第一大类：跑步训练数据】
+（前 24 小时无跑步记录）
+
+【第二大类：力量训练数据】
+（前 24 小时无力量训练记录）
+
+【第三大类：晨起恢复数据】
+
+1. 睡眠数据
+  · 睡眠评分：78（一般）
+  · 总时长 6小时59分　午睡 0分钟
+  · 深睡 1小时18分 / 浅睡 4小时12分 / REM 1小时29分 / 清醒 36分钟
+  · 分项：时长[一般] 压力[优秀] 清醒次数[一般]
+  · 分项：REM[21% 良好] 浅睡[60% 良好] 深睡[19% 优秀] 不安[一般]
+  · 血氧 96.0%（最低 82%）　呼吸 13.0次/分
+  · 睡眠心率 48.0　睡眠压力 8.0
+  · 睡眠需求 540 / 基准 480 分钟　实睡 419 分钟　欠 121 分钟
+
+2. HRV 状态
+  · 状态 失衡　昨晚均值 87ms　昨晚5分钟最高 130ms
+  · 7天均值 70ms　平衡区间 73~96ms
+
+3. 静息心率
+  · 今晨 43　对比7天均值 46
+
+4. 身体电量
+  · 晨起峰值 100（高）　午夜起点 38　最低 38　当日最后 92
+
+5. 其他日常指标
+  · 压力：平均 8 / 最高 86
+  · 步数 168　距离 0.1km　消耗 719.0千卡
+  · 今天课表：无计划
+
+6. 旧伤晨起专项（需手动填写）
+  · 左脚踝内侧胫骨后肌腱（）　腰椎（）　右脚跟腱（）
+
+【教练判定】
+  · 灯：🟡 黄　结论：改
+  · 理由：7 日均 HRV 70 < 76
+  · 理由：睡眠 <7h
+  · 计划调整：
+    （未获取到训练计划）
+
+【总结】
+今天状态总体还行（1 项提醒），照常训练，注意下面几点。
+
+问题与建议：
+🟡 [HRV失衡] 黄｜HRV=失衡
+   → 强度降档，别做间歇
+
+【训练计划（Garmin Coach · 5公里 计划）】
+  （今天及未来 48 小时没有训练安排）
+
+【原始数据（可复制导出）】
+{"date": "2026-12-03", "training_status": "无", "fitness_trend": "未知", "acwr_ratio": null, "acwr_status_raw": null, "acwr_status": null, "acute_load": null, "chronic_load": null, "vo2max": null, "load_balance": null, "load_alow": null, "load_alow_min": null, "load_alow_max": null, "load_ahigh": null, "load_ahigh_min": null, "load_ahigh_max": null, "load_ana": null, "load_ana_min": null, "load_ana_max": null, "device": null, "sleep_score": 78, "sleep_qualifier_raw": "FAIR", "sleep_qualifier": "一般", "sleep_duration": "6小时59分", "nap": "0分钟", "deep": "1小时18分", "light": "4小时12分", "rem": "1小时29分", "awake": "36分钟", "sleep_subs": {"时长": "一般", "压力": "优秀", "清醒次数": "一般", "REM占比": "21% 良好", "浅睡占比": "60% 良好", "深睡占比": "19% 优秀", "不安": "一般"}, "spo2_avg": 96.0, "spo2_low": 82, "respiration": 13.0, "sleep_hr": 48.0, "sleep_stress": 8.0, "sleep_need_min": 540, "sleep_need_baseline": 480, "sleep_actual_min": 419, "sleep_debt_min": 121, "sleep_hours": 6.98, "hrv_status_raw": "UNBALANCED", "hrv_status": "失衡", "hrv_night": 87, "hrv_5min_high": 130, "hrv_weekly": 70, "hrv_baseline_low": 73, "hrv_baseline_high": 96, "rhr": 43, "rhr_7d": 46, "stress_avg": 8, "stress_max": 86, "steps": 168, "distance_km": 0.1, "calories": 719.0, "has_workout": false, "body_battery": 100, "body_battery_peak": 100, "body_battery_min": 38, "body_battery_last": 92, "bb_level": "高", "body_battery_midnight": 38, "run_activities": [], "strength_activities": [], "plan_name": "5公里 计划", "plan_workouts": [], "ankle": null, "pain": null, "energy": null, "soreness": null, "coach_eval": {"icon": "🟡", "light": "黄", "verdict": "改", "reasons": ["7 日均 HRV 70 < 76", "睡眠 <7h"], "plan": [], "runs": [], "today_plan": null}, "coach_row": {"date": "2026-12-03", "sleep_hours": 6.98, "sleep_score": 78, "hrv_rmssd": 87, "hrv_7d": 70, "rhr": 43, "training_load": 0, "body_battery": 100, "stress": 8, "pain": null, "ankle": null}}
