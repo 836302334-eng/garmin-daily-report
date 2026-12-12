@@ -1,0 +1,55 @@
+================================================
+Garmin 训练日报 · 2026-12-13
+================================================
+
+【第一大类：跑步训练数据】
+（前 24 小时无跑步记录）
+
+【第二大类：力量训练数据】
+（前 24 小时无力量训练记录）
+
+【第三大类：晨起恢复数据】
+
+1. 睡眠数据
+  · 睡眠评分：-（未知）
+  · 总时长 -　午睡 -
+  · 深睡 - / 浅睡 - / REM - / 清醒 -
+  · 分项：时长[未知] 压力[未知] 清醒次数[未知]
+  · 分项：REM[-% 未知] 浅睡[-% 未知] 深睡[-% 未知] 不安[未知]
+  · 血氧 None%（最低 None%）　呼吸 None次/分
+  · 睡眠心率 None　睡眠压力 None
+  · 睡眠需求 460 / 基准 480 分钟　实睡 0 分钟　欠 460 分钟
+
+2. HRV 状态
+  · 状态 None　昨晚均值 Nonems　昨晚5分钟最高 Nonems
+  · 7天均值 Nonems　平衡区间 None~Nonems
+
+3. 静息心率
+  · 今晨 None　对比7天均值 None
+
+4. 身体电量
+  · 晨起峰值 None（-）　午夜起点 None　最低 None　当日最后 None
+
+5. 其他日常指标
+  · 压力：平均 None / 最高 None
+  · 步数 None　距离 Nonekm　消耗 None千卡
+  · 今天课表：无计划
+
+6. 旧伤晨起专项（需手动填写）
+  · 左脚踝内侧胫骨后肌腱（）　腰椎（）　右脚跟腱（）
+
+【教练判定】
+  · 灯：🟢 绿　结论：练
+  · 理由：各项达标
+  · 计划调整：
+    （未获取到训练计划）
+
+【总结】
+今天各项指标正常，可以照课表练。
+（没有命中任何问题。）
+
+【训练计划（Garmin Coach · 训练计划）】
+  （未获取到教练计划）
+
+【原始数据（可复制导出）】
+{"date": "2026-12-13", "training_status": "无", "fitness_trend": "未知", "acwr_ratio": null, "acwr_status_raw": null, "acwr_status": null, "acute_load": null, "chronic_load": null, "vo2max": null, "load_balance": null, "load_alow": null, "load_alow_min": null, "load_alow_max": null, "load_ahigh": null, "load_ahigh_min": null, "load_ahigh_max": null, "load_ana": null, "load_ana_min": null, "load_ana_max": null, "device": null, "sleep_score": null, "sleep_qualifier_raw": null, "sleep_qualifier": "未知", "sleep_duration": "-", "nap": "-", "deep": "-", "light": "-", "rem": "-", "awake": "-", "sleep_subs": {"时长": "未知", "压力": "未知", "清醒次数": "未知", "REM占比": "-% 未知", "浅睡占比": "-% 未知", "深睡占比": "-% 未知", "不安": "未知"}, "spo2_avg": null, "spo2_low": null, "respiration": null, "sleep_hr": null, "sleep_stress": null, "sleep_need_min": 460, "sleep_need_baseline": 480, "sleep_actual_min": 0, "sleep_debt_min": 460, "sleep_hours": null, "hrv_status_raw": null, "hrv_status": null, "hrv_night": null, "hrv_5min_high": null, "hrv_weekly": null, "hrv_baseline_low": null, "hrv_baseline_high": null, "rhr": null, "rhr_7d": null, "stress_avg": null, "stress_max": null, "steps": null, "distance_km": null, "calories": null, "has_workout": false, "body_battery": null, "body_battery_peak": null, "body_battery_min": null, "body_battery_last": null, "bb_level": null, "run_activities": [], "strength_activities": [], "plan_name": null, "plan_workouts": null, "ankle": null, "pain": null, "energy": null, "soreness": null, "coach_eval": {"icon": "🟢", "light": "绿", "verdict": "练", "reasons": ["各项达标"], "plan": [], "runs": [], "today_plan": null}, "coach_row": {"date": "2026-12-13", "sleep_hours": null, "sleep_score": null, "hrv_rmssd": null, "hrv_7d": null, "rhr": null, "training_load": 0, "body_battery": null, "stress": null, "pain": null, "ankle": null}}
