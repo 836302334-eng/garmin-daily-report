@@ -4,6 +4,7 @@ Garmin 训练日报 · 2026-12-16
 
 【第一大类：跑步训练数据】
 （前 24 小时无跑步记录）
+  ⚠ 今日步数与距离显示有活动，但未识别到跑步记录：可能是活动类型（越野/跑步机/场地）或尚未同步
 
 【第二大类：力量训练数据】
 （前 24 小时无力量训练记录）
@@ -11,28 +12,28 @@ Garmin 训练日报 · 2026-12-16
 【第三大类：晨起恢复数据】
 
 1. 睡眠数据
-  · 睡眠评分：-（未知）
-  · 总时长 -　午睡 -
-  · 深睡 - / 浅睡 - / REM - / 清醒 -
-  · 分项：时长[未知] 压力[未知] 清醒次数[未知]
-  · 分项：REM[-% 未知] 浅睡[-% 未知] 深睡[-% 未知] 不安[未知]
-  · 血氧 None%（最低 None%）　呼吸 None次/分
-  · 睡眠心率 None　睡眠压力 None
-  · 睡眠需求 500 / 基准 480 分钟　实睡 0 分钟　欠 500 分钟
+  · 睡眠评分：71（一般）
+  · 总时长 5小时54分　午睡 30分钟
+  · 深睡 1小时26分 / 浅睡 2小时36分 / REM 1小时52分 / 清醒 32分钟
+  · 分项：时长[一般] 压力[一般] 清醒次数[一般]
+  · 分项：REM[32% 一般] 浅睡[44% 优秀] 深睡[24% 优秀] 不安[一般]
+  · 血氧 95.0%（最低 78%）　呼吸 13.0次/分
+  · 睡眠心率 52.0　睡眠压力 17.0
+  · 睡眠需求 500 / 基准 480 分钟　实睡 354 分钟　欠 146 分钟
 
 2. HRV 状态
-  · 状态 None　昨晚均值 Nonems　昨晚5分钟最高 Nonems
-  · 7天均值 Nonems　平衡区间 None~Nonems
+  · 状态 失衡　昨晚均值 66ms　昨晚5分钟最高 94ms
+  · 7天均值 69ms　平衡区间 70~96ms
 
 3. 静息心率
-  · 今晨 50　对比7天均值 46
+  · 今晨 47　对比7天均值 46
 
 4. 身体电量
-  · 晨起峰值 31（低）　午夜起点 21　最低 21　当日最后 31
+  · 晨起峰值 82（高）　午夜起点 21　最低 21　当日最后 26
 
 5. 其他日常指标
-  · 压力：平均 9 / 最高 20
-  · 步数 None　距离 Nonekm　消耗 73.0千卡
+  · 压力：平均 32 / 最高 93
+  · 步数 9734　距离 7.6km　消耗 1852.0千卡
   · 今天课表：无计划
 
 6. 旧伤晨起专项（需手动填写）
@@ -40,8 +41,9 @@ Garmin 训练日报 · 2026-12-16
 
 【教练判定】
   · 灯：🔴 红　结论：休
-  · 理由：静息心率 50 ≥ 绝对红线 44
-  · 理由：电量 <50
+  · 理由：HRV 66 < 76
+  · 理由：静息心率 47 ≥ 绝对红线 44
+  · 理由：睡眠 <6h
   · 计划调整：
     （未获取到训练计划）
 
@@ -49,13 +51,15 @@ Garmin 训练日报 · 2026-12-16
 今天状态红灯，不做主课。
 
 问题与建议：
-🔴 [静息心率高] 红｜今日50 ≥ 红线 44
+🟡 [训练状态告警] 黄｜训练状态=退化停训
+   → 今天别加量，观察调整
+🔴 [HRV低于红线] 红｜HRV=66 < 76
+   → 今天不做强度；只做轻松跑或休
+🔴 [静息心率高] 红｜今日47 ≥ 红线 44
    → 休息或极轻松活动
-🟡 [身体电量低] 黄｜当日峰值电量=31
-   → 先充电，强度课换轻松跑或后挪
 
 【训练计划（Garmin Coach · 训练计划）】
   （未获取到教练计划）
 
 【原始数据（可复制导出）】
-{"date": "2026-12-16", "training_status": "无", "fitness_trend": "未知", "acwr_ratio": null, "acwr_status_raw": null, "acwr_status": null, "acute_load": null, "chronic_load": null, "vo2max": null, "load_balance": null, "load_alow": null, "load_alow_min": null, "load_alow_max": null, "load_ahigh": null, "load_ahigh_min": null, "load_ahigh_max": null, "load_ana": null, "load_ana_min": null, "load_ana_max": null, "device": null, "sleep_score": null, "sleep_qualifier_raw": null, "sleep_qualifier": "未知", "sleep_duration": "-", "nap": "-", "deep": "-", "light": "-", "rem": "-", "awake": "-", "sleep_subs": {"时长": "未知", "压力": "未知", "清醒次数": "未知", "REM占比": "-% 未知", "浅睡占比": "-% 未知", "深睡占比": "-% 未知", "不安": "未知"}, "spo2_avg": null, "spo2_low": null, "respiration": null, "sleep_hr": null, "sleep_stress": null, "sleep_need_min": 500, "sleep_need_baseline": 480, "sleep_actual_min": 0, "sleep_debt_min": 500, "sleep_hours": null, "hrv_status_raw": null, "hrv_status": null, "hrv_night": null, "hrv_5min_high": null, "hrv_weekly": null, "hrv_baseline_low": null, "hrv_baseline_high": null, "rhr": 50, "rhr_7d": 46, "stress_avg": 9, "stress_max": 20, "steps": null, "distance_km": null, "calories": 73.0, "has_workout": false, "body_battery": 31, "body_battery_peak": 31, "body_battery_min": 21, "body_battery_last": 31, "bb_level": "低", "body_battery_midnight": 21, "run_activities": [], "strength_activities": [], "plan_name": null, "plan_workouts": null, "ankle": null, "pain": null, "energy": null, "soreness": null, "coach_eval": {"icon": "🔴", "light": "红", "verdict": "休", "reasons": ["静息心率 50 ≥ 绝对红线 44", "电量 <50"], "plan": [], "runs": [], "today_plan": null}, "coach_row": {"date": "2026-12-16", "sleep_hours": null, "sleep_score": null, "hrv_rmssd": null, "hrv_7d": null, "rhr": 50, "training_load": 0, "body_battery": 31, "stress": 9, "pain": null, "ankle": null}}
+{"date": "2026-12-16", "training_status": "退化停训", "fitness_trend": "下降", "acwr_ratio": 0.1, "acwr_status_raw": "LOW", "acwr_status": "偏低", "acute_load": 20, "chronic_load": 176, "vo2max": 46.1, "load_balance": "AEROBIC_HIGH_SHORTAGE", "load_alow": 268.6112, "load_alow_min": 129, "load_alow_max": 340, "load_ahigh": 0.0, "load_ahigh_min": 257, "load_ahigh_max": 468, "load_ana": 0.0, "load_ana_min": 0, "load_ana_max": 211, "device": "Forerunner 265", "sleep_score": 71, "sleep_qualifier_raw": "FAIR", "sleep_qualifier": "一般", "sleep_duration": "5小时54分", "nap": "30分钟", "deep": "1小时26分", "light": "2小时36分", "rem": "1小时52分", "awake": "32分钟", "sleep_subs": {"时长": "一般", "压力": "一般", "清醒次数": "一般", "REM占比": "32% 一般", "浅睡占比": "44% 优秀", "深睡占比": "24% 优秀", "不安": "一般"}, "spo2_avg": 95.0, "spo2_low": 78, "respiration": 13.0, "sleep_hr": 52.0, "sleep_stress": 17.0, "sleep_need_min": 500, "sleep_need_baseline": 480, "sleep_actual_min": 354, "sleep_debt_min": 146, "sleep_hours": 5.9, "hrv_status_raw": "UNBALANCED", "hrv_status": "失衡", "hrv_night": 66, "hrv_5min_high": 94, "hrv_weekly": 69, "hrv_baseline_low": 70, "hrv_baseline_high": 96, "rhr": 47, "rhr_7d": 46, "stress_avg": 32, "stress_max": 93, "steps": 9734, "distance_km": 7.6, "calories": 1852.0, "has_workout": false, "body_battery": 82, "body_battery_peak": 82, "body_battery_min": 21, "body_battery_last": 26, "bb_level": "高", "body_battery_midnight": 21, "run_activities": [], "strength_activities": [], "run_missing_hint": true, "plan_name": null, "plan_workouts": null, "ankle": null, "pain": null, "energy": null, "soreness": null, "coach_eval": {"icon": "🔴", "light": "红", "verdict": "休", "reasons": ["HRV 66 < 76", "静息心率 47 ≥ 绝对红线 44", "睡眠 <6h"], "plan": [], "runs": [], "today_plan": null}, "coach_row": {"date": "2026-12-16", "sleep_hours": 5.9, "sleep_score": 71, "hrv_rmssd": 66, "hrv_7d": 69, "rhr": 47, "training_load": 0, "body_battery": 82, "stress": 32, "pain": null, "ankle": null}}
