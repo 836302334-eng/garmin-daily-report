@@ -1,0 +1,72 @@
+================================================
+Garmin 训练日报 · 2026-12-20
+================================================
+
+【第一大类：跑步训练数据】
+（前 24 小时无跑步记录）
+
+【第二大类：力量训练数据】
+
+1. 基础训练指标
+  · 日期：2026-12-19 18:50:14　总时长 22分钟　总组数 0　总消耗 103千卡
+
+2. 动作与重量详细指标
+  · （本次训练未记录具体动作和重量）
+
+3. 主观与伤病预警（需手动填写）
+  · 动作降级情况：是否降重量/降到多少kg（）
+  · 腰部反馈：深蹲/硬拉腰部压力或牵扯感（）
+  · 脚踝反馈：负重时左脚踝内侧隐痛（）
+  · 执行感受：轻松/正常/力有不逮（）
+
+【第三大类：晨起恢复数据】
+
+1. 睡眠数据
+  · 睡眠评分：94（优秀）
+  · 总时长 8小时19分　午睡 0分钟
+  · 深睡 1小时40分 / 浅睡 4小时25分 / REM 2小时15分 / 清醒 9分钟
+  · 分项：时长[优秀] 压力[良好] 清醒次数[优秀]
+  · 分项：REM[27% 优秀] 浅睡[53% 优秀] 深睡[20% 优秀] 不安[良好]
+  · 血氧 97.0%（最低 83%）　呼吸 13.0次/分
+  · 睡眠心率 52.0　睡眠压力 14.0
+  · 睡眠需求 460 / 基准 480 分钟　实睡 500 分钟　欠 0 分钟
+
+2. HRV 状态
+  · 状态 偏低　昨晚均值 68ms　昨晚5分钟最高 102ms
+  · 7天均值 63ms　平衡区间 69~95ms
+
+3. 静息心率
+  · 今晨 47　对比7天均值 48
+
+4. 身体电量
+  · 晨起峰值 100（高）　午夜起点 25　最低 25　当日最后 75
+
+5. 其他日常指标
+  · 压力：平均 18 / 最高 90
+  · 步数 642　距离 0.5km　消耗 1284.0千卡
+  · 今天课表：无计划
+
+6. 旧伤晨起专项（需手动填写）
+  · 左脚踝内侧胫骨后肌腱（）　腰椎（）　右脚跟腱（）
+
+【教练判定】
+  · 灯：🔴 红　结论：休
+  · 理由：HRV 68 < 76
+  · 理由：静息心率 47 ≥ 绝对红线 44
+  · 计划调整：
+    （未获取到训练计划）
+
+【总结】
+今天状态红灯，不做主课。
+
+问题与建议：
+🔴 [HRV低于红线] 红｜HRV=68 < 76
+   → 今天不做强度；只做轻松跑或休
+🔴 [静息心率高] 红｜今日47 ≥ 红线 44
+   → 休息或极轻松活动
+
+【训练计划（Garmin Coach · 训练计划）】
+  （未获取到教练计划）
+
+【原始数据（可复制导出）】
+{"date": "2026-12-20", "training_status": "无", "fitness_trend": "持平", "acwr_ratio": 0.1, "acwr_status_raw": "LOW", "acwr_status": "偏低", "acute_load": 29, "chronic_load": 176, "vo2max": 45.7, "load_balance": "BELOW_TARGETS", "load_alow": 116.01578, "load_alow_min": 126, "load_alow_max": 337, "load_ahigh": 0.0, "load_ahigh_min": 260, "load_ahigh_max": 471, "load_ana": 0.0, "load_ana_min": 0, "load_ana_max": 211, "device": "Forerunner 265", "sleep_score": 94, "sleep_qualifier_raw": "EXCELLENT", "sleep_qualifier": "优秀", "sleep_duration": "8小时19分", "nap": "0分钟", "deep": "1小时40分", "light": "4小时25分", "rem": "2小时15分", "awake": "9分钟", "sleep_subs": {"时长": "优秀", "压力": "良好", "清醒次数": "优秀", "REM占比": "27% 优秀", "浅睡占比": "53% 优秀", "深睡占比": "20% 优秀", "不安": "良好"}, "spo2_avg": 97.0, "spo2_low": 83, "respiration": 13.0, "sleep_hr": 52.0, "sleep_stress": 14.0, "sleep_need_min": 460, "sleep_need_baseline": 480, "sleep_actual_min": 500, "sleep_debt_min": 0, "sleep_hours": 8.33, "hrv_status_raw": "LOW", "hrv_status": "偏低", "hrv_night": 68, "hrv_5min_high": 102, "hrv_weekly": 63, "hrv_baseline_low": 69, "hrv_baseline_high": 95, "rhr": 47, "rhr_7d": 48, "stress_avg": 18, "stress_max": 90, "steps": 642, "distance_km": 0.5, "calories": 1284.0, "has_workout": false, "body_battery": 100, "body_battery_peak": 100, "body_battery_min": 25, "body_battery_last": 75, "bb_level": "高", "body_battery_midnight": 25, "run_activities": [], "strength_activities": [{"name": "D-Lite臀腿核心恢复", "time": "2026-12-19 18:50:14", "hours_ago": 20.8, "duration": "22分钟", "avg_hr": 86.0, "max_hr": 132.0, "calories": 103, "set_count": 0, "details": {}, "unknown_exercises": []}], "plan_name": null, "plan_workouts": null, "ankle": null, "pain": null, "energy": null, "soreness": null, "coach_eval": {"icon": "🔴", "light": "红", "verdict": "休", "reasons": ["HRV 68 < 76", "静息心率 47 ≥ 绝对红线 44"], "plan": [], "runs": [], "today_plan": null}, "coach_row": {"date": "2026-12-20", "sleep_hours": 8.33, "sleep_score": 94, "hrv_rmssd": 68, "hrv_7d": 63, "rhr": 47, "training_load": 0, "body_battery": 100, "stress": 18, "pain": null, "ankle": null}}
