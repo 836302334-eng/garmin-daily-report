@@ -1,0 +1,110 @@
+================================================
+Garmin 训练日报 · 2026-12-24
+================================================
+
+【第一大类：跑步训练数据】
+
+1. 基础环境与时间指标
+  · 日期与时间：2026-12-23 19:23:17（夜跑）
+  · 天气（Open-Meteo）：温度 6.6℃　湿度 76%　风速 7.1 km/h　降雨 0.0 mm
+    （设备温度 18.0~23.0℃ 为腕温，仅参考）
+  · 装备：手表 Forerunner 265　跑鞋型号（）
+
+2. 核心配速与距离指标
+  · 总距离 2.88km　总时长 27分钟（含暂停 27分钟）
+  · 平均配速 9'26"/km　最快瞬时配速 8'09"/km
+  · 分段配速：
+      - 间歇：2.88km　27分钟　9'26"/km
+      - 跑步：2.76km　25分钟　9'10"/km
+      - 步行：0.13km　1分钟　15'23"/km
+
+3. 心肺与心率指标
+  · 平均心率 116.0 / 最高心率 126.0
+  · 心率区间：Z1 1601秒(100%)　Z2 0秒(0%)　Z3 0秒(0%)　Z4 0秒(0%)　Z5 0秒(0%)
+  · 心率漂移：疑似有（漂移 +5.0 bpm）
+    - 前段 第3~11分钟：平均心率 116 bpm，配速 8'17"/km
+    - 后段 第11~11分钟：平均心率 121 bpm，配速 8'14"/km
+
+4. 跑姿与生物力学指标
+  · 平均步频 167 / 最高步频 179 步/分
+  · 平均步幅 0.64m
+  · 垂直振幅 6.8cm　垂直步幅比 10.9%
+  · 触地时间 285ms
+
+5. 负荷与恢复指标
+  · 训练效果：有氧 1.3 / 无氧 0.0
+  · 运动负荷 11.5
+  · 末尾降速恢复：2 分钟心率下降 6.0 bpm（120 → 114）
+  · 卡路里 224　预估汗液流失 346ml
+
+6. 高强度段分析（冲刺/间歇/阈值）
+  · 主课段：识别出 5 个强度段（配速快于 9'46"/km），累计 22分钟
+  · 步频：平均 172.4 / 最高 179.0 步/分
+  · 心率：平均 116.3 / 最高 123.0 bpm
+  · 触地时间：平均 283.9ms / 最短 272.0ms　腾空时间 64.1ms
+  · 触地腾空比：4.43
+  · 垂直振幅 6.9cm　步幅 64.1cm
+  · 心率恢复速度：峰值后 2 分钟下降 4.0 bpm
+
+7. 主观与伤病预警（需手动填写）
+  · 旧伤反馈：左脚踝内侧胫骨后肌腱是否不适（）时间点（）评分0-10（）继续/降速/停止（）
+  · 其他不适：胫骨前肌（）右跟腱（）腰椎（）膝盖（）
+  · 体感：轻松/有点累/很累（）　抽筋前兆（）
+  · 跑后处理：冰敷15分钟（）　脚踝等长收缩（）
+
+【第二大类：力量训练数据】
+（前 24 小时无力量训练记录）
+
+【第三大类：晨起恢复数据】
+
+1. 睡眠数据
+  · 睡眠评分：86（良好）
+  · 总时长 7小时13分　午睡 30分钟
+  · 深睡 1小时22分 / 浅睡 3小时44分 / REM 2小时7分 / 清醒 13分钟
+  · 分项：时长[良好] 压力[良好] 清醒次数[良好]
+  · 分项：REM[29% 优秀] 浅睡[52% 优秀] 深睡[19% 优秀] 不安[良好]
+  · 血氧 96.0%（最低 82%）　呼吸 13.0次/分
+  · 睡眠心率 51.0　睡眠压力 16.0
+  · 睡眠需求 480 / 基准 480 分钟　实睡 433 分钟　欠 47 分钟
+
+2. HRV 状态
+  · 状态 失衡　昨晚均值 64ms　昨晚5分钟最高 96ms
+  · 7天均值 66ms　平衡区间 68~93ms
+
+3. 静息心率
+  · 今晨 46　对比7天均值 47
+
+4. 身体电量
+  · 晨起峰值 93（高）　午夜起点 24　最低 24　当日最后 62
+
+5. 其他日常指标
+  · 压力：平均 20 / 最高 84
+  · 步数 3135　距离 2.5km　消耗 1282.0千卡
+  · 今天课表：无计划
+
+6. 旧伤晨起专项（需手动填写）
+  · 左脚踝内侧胫骨后肌腱（）　腰椎（）　右脚跟腱（）
+
+【教练判定】
+  · 灯：🔴 红　结论：休
+  · 理由：HRV 64 < 76
+  · 理由：静息心率 46 ≥ 绝对红线 44
+  · 计划调整：
+    （未获取到训练计划）
+  · 已完成跑步复盘：
+    - 常州市 跑步：慢跑步频 167 偏低（<176）
+
+【总结】
+今天状态红灯，不做主课。
+
+问题与建议：
+🔴 [HRV低于红线] 红｜HRV=64 < 76
+   → 今天不做强度；只做轻松跑或休
+🔴 [静息心率高] 红｜今日46 ≥ 红线 44
+   → 休息或极轻松活动
+
+【训练计划（Garmin Coach · 训练计划）】
+  （未获取到教练计划）
+
+【原始数据（可复制导出）】
+{"date": "2026-12-24", "training_status": "维持", "fitness_trend": "持平", "acwr_ratio": 0.2, "acwr_status_raw": "LOW", "acwr_status": "偏低", "acute_load": 47, "chronic_load": 176, "vo2max": 45.7, "load_balance": "AEROBIC_HIGH_SHORTAGE", "load_alow": 141.08806, "load_alow_min": 126, "load_alow_max": 337, "load_ahigh": 0.0, "load_ahigh_min": 260, "load_ahigh_max": 471, "load_ana": 0.0, "load_ana_min": 0, "load_ana_max": 211, "device": "Forerunner 265", "sleep_score": 86, "sleep_qualifier_raw": "GOOD", "sleep_qualifier": "良好", "sleep_duration": "7小时13分", "nap": "30分钟", "deep": "1小时22分", "light": "3小时44分", "rem": "2小时7分", "awake": "13分钟", "sleep_subs": {"时长": "良好", "压力": "良好", "清醒次数": "良好", "REM占比": "29% 优秀", "浅睡占比": "52% 优秀", "深睡占比": "19% 优秀", "不安": "良好"}, "spo2_avg": 96.0, "spo2_low": 82, "respiration": 13.0, "sleep_hr": 51.0, "sleep_stress": 16.0, "sleep_need_min": 480, "sleep_need_baseline": 480, "sleep_actual_min": 433, "sleep_debt_min": 47, "sleep_hours": 7.22, "hrv_status_raw": "UNBALANCED", "hrv_status": "失衡", "hrv_night": 64, "hrv_5min_high": 96, "hrv_weekly": 66, "hrv_baseline_low": 68, "hrv_baseline_high": 93, "rhr": 46, "rhr_7d": 47, "stress_avg": 20, "stress_max": 84, "steps": 3135, "distance_km": 2.5, "calories": 1282.0, "has_workout": false, "body_battery": 93, "body_battery_peak": 93, "body_battery_min": 24, "body_battery_last": 62, "bb_level": "高", "body_battery_midnight": 24, "run_activities": [{"name": "常州市 跑步", "time": "2026-12-23 19:23:17", "period": "夜跑", "course": null, "hours_ago": 20.9, "temp_min": 18.0, "temp_max": 23.0, "device": "Forerunner 265", "lat": 31.85795341618359, "lon": 119.97828019782901, "distance_km": 2.88, "duration": "27分钟", "duration_sec": 1634.6810302734375, "elapsed": "27分钟", "pace": "9'26\"", "pace_sec": 566.6806764330481, "best_pace": "8'09\"", "splits": [{"type": "间歇", "distance_km": 2.88, "duration": "27分钟", "pace": "9'26\""}, {"type": "跑步", "distance_km": 2.76, "duration": "25分钟", "pace": "9'10\""}, {"type": "步行", "distance_km": 0.13, "duration": "1分钟", "pace": "15'23\""}], "main_pace": 566.6806764330481, "avg_hr": 116.0, "max_hr": 126.0, "zones": [{"zone": 1, "sec": 1601, "pct": 100}, {"zone": 2, "sec": 0, "pct": 0}, {"zone": 3, "sec": 0, "pct": 0}, {"zone": 4, "sec": 0, "pct": 0}, {"zone": 5, "sec": 0, "pct": 0}], "avg_cadence": 167, "max_cadence": 179, "stride": 0.64, "vo_osc": 6.8, "gct": 285, "vert_ratio": 10.9, "aerobic_te": 1.3, "anaerobic_te": 0.0, "training_load": 11.5, "calories": 224, "sweat": 346, "elevation_gain": 3.0, "weather": {"temp": 6.6, "humidity": 76, "wind": 7.1, "precip": 0.0, "at": "2026-12-23T19:00", "source": "Open-Meteo"}, "intensity": {"segments": 5, "threshold_pace": "9'46\"", "duration": "22分钟", "hr_avg": 116.3, "hr_max": 123.0, "cad_avg": 172.4, "cad_max": 179.0, "gct_avg": 283.9, "gct_min": 272.0, "air_avg": 64.1, "gct_ratio": 4.43, "osc_avg": 6.9, "stride_avg": 64.1, "hr_recovery": 4.0}, "cardiac_drift": {"verdict": "疑似有", "drift": 5.0, "front_time": "第3~11分钟", "back_time": "第11~11分钟", "front_hr": 116, "back_hr": 121, "front_pace": "8'17\"", "back_pace": "8'14\"", "accel": false}, "end_recovery": {"drop": 6.0, "start_hr": 120, "end_hr": 114}}], "strength_activities": [], "plan_name": null, "plan_workouts": null, "ankle": null, "pain": null, "energy": null, "soreness": null, "coach_eval": {"icon": "🔴", "light": "红", "verdict": "休", "reasons": ["HRV 64 < 76", "静息心率 46 ≥ 绝对红线 44"], "plan": [], "runs": [{"name": "常州市 跑步", "flags": ["慢跑步频 167 偏低（<176）"]}], "today_plan": null}, "coach_row": {"date": "2026-12-24", "sleep_hours": 7.22, "sleep_score": 86, "hrv_rmssd": 64, "hrv_7d": 66, "rhr": 46, "training_load": 11.5, "body_battery": 93, "stress": 20, "pain": null, "ankle": null}}
