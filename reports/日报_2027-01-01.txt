@@ -1,0 +1,112 @@
+================================================
+Garmin 训练日报 · 2027-01-01
+================================================
+
+【第一大类：跑步训练数据】
+
+1. 基础环境与时间指标
+  · 日期与时间：2027-01-01 14:56:08（夜跑）
+  · 本次课程：间歇训练
+  · 天气（Open-Meteo）：温度 1.2℃　湿度 31%　风速 11.1 km/h　降雨 0.0 mm
+    （设备温度 15.0~26.0℃ 为腕温，仅参考）
+  · 装备：手表 Forerunner 265　跑鞋型号（）
+
+2. 核心配速与距离指标
+  · 总距离 5.41km　总时长 42分钟（含暂停 43分钟）
+  · 平均配速 7'56"/km　最快瞬时配速 3'57"/km
+  · 分段配速：
+      - 热身：0.15km　3分钟　20'25"/km
+      - RWD_STAND：0.01km　0分钟　40'22"/km
+      - 步行：0.57km　9分钟　15'50"/km
+      - 间歇：4.68km　31分钟　6'46"/km
+      - INTERVAL_RECOVERY：0.58km　8分钟　14'03"/km
+      - 跑步：4.83km　33分钟　6'54"/km
+
+3. 心肺与心率指标
+  · 平均心率 140.0 / 最高心率 182.0
+  · 心率区间：Z1 570秒(22%)　Z2 1058秒(42%)　Z3 348秒(14%)　Z4 341秒(13%)　Z5 225秒(9%)
+  · 心率漂移：无
+
+4. 跑姿与生物力学指标
+  · 平均步频 152 / 最高步频 195 步/分
+  · 平均步幅 0.84m
+  · 垂直振幅 7.1cm　垂直步幅比 9.1%
+  · 触地时间 266ms
+
+5. 负荷与恢复指标
+  · 训练效果：有氧 3.2 / 无氧 2.2
+  · 运动负荷 91.8
+  · 末尾降速恢复：2 分钟心率下降 27.0 bpm（152 → 125）
+  · 卡路里 509　预估汗液流失 594ml
+
+6. 主课段专项分析（间歇训练课程，已去除热身/冷身）
+  · 主课段：识别出 7 个强度段（配速快于 7'06"/km），累计 19分钟
+  · 步频：平均 180.0 / 最高 195.0 步/分
+  · 心率：平均 147.7 / 最高 182.0 bpm
+  · 触地时间：平均 252.0ms / 最短 204.0ms　腾空时间 81.3ms
+  · 触地腾空比：3.1
+  · 垂直振幅 7.8cm　步幅 94.1cm
+  · 心率恢复速度：峰值后 2 分钟下降 21.0 bpm
+
+7. 主观与伤病预警（需手动填写）
+  · 旧伤反馈：左脚踝内侧胫骨后肌腱是否不适（）时间点（）评分0-10（）继续/降速/停止（）
+  · 其他不适：胫骨前肌（）右跟腱（）腰椎（）膝盖（）
+  · 体感：轻松/有点累/很累（）　抽筋前兆（）
+  · 跑后处理：冰敷15分钟（）　脚踝等长收缩（）
+
+【第二大类：力量训练数据】
+（前 24 小时无力量训练记录）
+
+【第三大类：晨起恢复数据】
+
+1. 睡眠数据
+  · 睡眠评分：87（良好）
+  · 总时长 8小时0分　午睡 0分钟
+  · 深睡 1小时43分 / 浅睡 3小时53分 / REM 2小时24分 / 清醒 19分钟
+  · 分项：时长[优秀] 压力[一般] 清醒次数[一般]
+  · 分项：REM[30% 良好] 浅睡[49% 优秀] 深睡[21% 优秀] 不安[一般]
+  · 血氧 97.0%（最低 80%）　呼吸 12.0次/分
+  · 睡眠心率 49.0　睡眠压力 17.0
+  · 睡眠需求 480 / 基准 480 分钟　实睡 480 分钟　欠 0 分钟
+
+2. HRV 状态
+  · 状态 平衡　昨晚均值 71ms　昨晚5分钟最高 101ms
+  · 7天均值 69ms　平衡区间 67~91ms
+
+3. 静息心率
+  · 今晨 45　对比7天均值 45
+
+4. 身体电量
+  · 晨起峰值 100（高）　午夜起点 33　最低 33　当日最后 48
+
+5. 其他日常指标
+  · 压力：平均 21 / 最高 79
+  · 步数 8846　距离 7.0km　消耗 1997.0千卡
+  · 今天课表：无计划
+
+6. 旧伤晨起专项（需手动填写）
+  · 左脚踝内侧胫骨后肌腱（）　腰椎（）　右脚跟腱（）
+
+【教练判定】
+  · 灯：🔴 红　结论：休
+  · 理由：HRV 71 < 76
+  · 理由：静息心率 45 ≥ 绝对红线 44
+  · 计划调整：
+    （未获取到训练计划）
+  · 已完成跑步复盘：
+    - 常州市 - 低容量乳酸阈间歇：Garmin 负荷 92 超黄线 85；慢跑步频 152 偏低（<176）
+
+【总结】
+今天状态红灯，不做主课。
+
+问题与建议：
+🔴 [HRV低于红线] 红｜HRV=71 < 76
+   → 今天不做强度；只做轻松跑或休
+🔴 [静息心率高] 红｜今日45 ≥ 红线 44
+   → 休息或极轻松活动
+
+【训练计划（Garmin Coach · 训练计划）】
+  （未获取到教练计划）
+
+【原始数据（可复制导出）】
+{"date": "2027-01-01", "training_status": "恢复中", "fitness_trend": "持平", "acwr_ratio": 1.1, "acwr_status_raw": "OPTIMAL", "acwr_status": "最佳", "acute_load": 210, "chronic_load": 176, "vo2max": 45.3, "load_balance": "AEROBIC_HIGH_SHORTAGE", "load_alow": 199.045, "load_alow_min": 124, "load_alow_max": 335, "load_ahigh": 86.07645, "load_ahigh_min": 262, "load_ahigh_max": 473, "load_ana": 24.260376, "load_ana_min": 0, "load_ana_max": 211, "device": "Forerunner 265", "sleep_score": 87, "sleep_qualifier_raw": "GOOD", "sleep_qualifier": "良好", "sleep_duration": "8小时0分", "nap": "0分钟", "deep": "1小时43分", "light": "3小时53分", "rem": "2小时24分", "awake": "19分钟", "sleep_subs": {"时长": "优秀", "压力": "一般", "清醒次数": "一般", "REM占比": "30% 良好", "浅睡占比": "49% 优秀", "深睡占比": "21% 优秀", "不安": "一般"}, "spo2_avg": 97.0, "spo2_low": 80, "respiration": 12.0, "sleep_hr": 49.0, "sleep_stress": 17.0, "sleep_need_min": 480, "sleep_need_baseline": 480, "sleep_actual_min": 480, "sleep_debt_min": 0, "sleep_hours": 8.0, "hrv_status_raw": "BALANCED", "hrv_status": "平衡", "hrv_night": 71, "hrv_5min_high": 101, "hrv_weekly": 69, "hrv_baseline_low": 67, "hrv_baseline_high": 91, "rhr": 45, "rhr_7d": 45, "stress_avg": 21, "stress_max": 79, "steps": 8846, "distance_km": 7.0, "calories": 1997.0, "has_workout": false, "body_battery": 100, "body_battery_peak": 100, "body_battery_min": 33, "body_battery_last": 48, "bb_level": "高", "body_battery_midnight": 33, "run_activities": [{"name": "常州市 - 低容量乳酸阈间歇", "time": "2027-01-01 14:56:08", "period": "夜跑", "course": ["间歇训练", true], "hours_ago": 2.4, "temp_min": 15.0, "temp_max": 26.0, "device": "Forerunner 265", "lat": 31.810406567528844, "lon": 119.97562179341912, "distance_km": 5.41, "duration": "42分钟", "duration_sec": 2578.031005859375, "elapsed": "43分钟", "pace": "7'56\"", "pace_sec": 476.1047566042105, "best_pace": "3'57\"", "splits": [{"type": "热身", "distance_km": 0.15, "duration": "3分钟", "pace": "20'25\""}, {"type": "RWD_STAND", "distance_km": 0.01, "duration": "0分钟", "pace": "40'22\""}, {"type": "步行", "distance_km": 0.57, "duration": "9分钟", "pace": "15'50\""}, {"type": "间歇", "distance_km": 4.68, "duration": "31分钟", "pace": "6'46\""}, {"type": "INTERVAL_RECOVERY", "distance_km": 0.58, "duration": "8分钟", "pace": "14'03\""}, {"type": "跑步", "distance_km": 4.83, "duration": "33分钟", "pace": "6'54\""}], "main_pace": 406.66794698321763, "avg_hr": 140.0, "max_hr": 182.0, "zones": [{"zone": 1, "sec": 570, "pct": 22}, {"zone": 2, "sec": 1058, "pct": 42}, {"zone": 3, "sec": 348, "pct": 14}, {"zone": 4, "sec": 341, "pct": 13}, {"zone": 5, "sec": 225, "pct": 9}], "avg_cadence": 152, "max_cadence": 195, "stride": 0.84, "vo_osc": 7.1, "gct": 266, "vert_ratio": 9.1, "aerobic_te": 3.2, "anaerobic_te": 2.2, "training_load": 91.8, "calories": 509, "sweat": 594, "elevation_gain": 7.0, "weather": {"temp": 1.2, "humidity": 31, "wind": 11.1, "precip": 0.0, "at": "2027-01-01T14:00", "source": "Open-Meteo"}, "intensity": {"segments": 7, "threshold_pace": "7'06\"", "duration": "19分钟", "hr_avg": 147.7, "hr_max": 182.0, "cad_avg": 180.0, "cad_max": 195.0, "gct_avg": 252.0, "gct_min": 204.0, "air_avg": 81.3, "gct_ratio": 3.1, "osc_avg": 7.8, "stride_avg": 94.1, "hr_recovery": 21.0}, "cardiac_drift": {"verdict": "无", "drift": 25.4, "front_time": "第0~9分钟", "back_time": "第21~40分钟", "front_hr": 127, "back_hr": 153, "front_pace": "7'00\"", "back_pace": "6'25\"", "accel": true}, "end_recovery": {"drop": 27.0, "start_hr": 152, "end_hr": 125}}], "strength_activities": [], "plan_name": null, "plan_workouts": null, "ankle": null, "pain": null, "energy": null, "soreness": null, "coach_eval": {"icon": "🔴", "light": "红", "verdict": "休", "reasons": ["HRV 71 < 76", "静息心率 45 ≥ 绝对红线 44"], "plan": [], "runs": [{"name": "常州市 - 低容量乳酸阈间歇", "flags": ["Garmin 负荷 92 超黄线 85", "慢跑步频 152 偏低（<176）"]}], "today_plan": null}, "coach_row": {"date": "2027-01-01", "sleep_hours": 8.0, "sleep_score": 87, "hrv_rmssd": 71, "hrv_7d": 69, "rhr": 45, "training_load": 91.8, "body_battery": 100, "stress": 21, "pain": null, "ankle": null}}
